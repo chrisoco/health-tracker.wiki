@@ -9,3 +9,7 @@ OpenFoodFacts (Barcode API):
 
 OpenFoodFacts Laravel:
 - https://github.com/openfoodfacts/openfoodfacts-laravel 
+
+Barcode Reader:
+- https://www.npmjs.com/package/vue-barcode-reader
+- https://dimoff2000.medium.com/how-to-add-a-qr-and-barcode-scanner-to-your-vue-js-app-545c23f31969
