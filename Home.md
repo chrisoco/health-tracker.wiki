@@ -1,5 +1,13 @@
 Welcome to the health-tracker wiki!
 
+Project Specific:
+- https://laravel.com/
+- https://laravel.com/docs/10.x/starter-kits#laravel-breeze
+- https://inertiajs.com/
+- https://vuejs.org/
+- https://tailwindcss.com/
+- https://daisyui.com/
+- https://github.com/rayvenues/eloquent-model-generator
 
 OpenFoodFacts (Barcode API):
 - https://world.openfoodfacts.org/data
